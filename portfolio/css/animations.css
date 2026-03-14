@@ -1,0 +1,538 @@
+/* ============================================
+   ADVANCED ANIMATIONS & EFFECTS
+   ============================================ */
+
+/* Glassmorphism Effect */
+.glass-effect {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+}
+
+/* Neon Effect */
+.neon-text {
+    text-shadow: 0 0 10px rgba(102, 126, 234, 0.8),
+                 0 0 20px rgba(118, 75, 162, 0.8),
+                 0 0 30px rgba(102, 126, 234, 0.6);
+}
+
+/* Gradient Text */
+.gradient-text {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Shimmer Effect */
+@keyframes shimmer {
+    0% {
+        background-position: -1000px 0;
+    }
+    100% {
+        background-position: 1000px 0;
+    }
+}
+
+.shimmer {
+    animation: shimmer 2s infinite;
+    background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+    background-size: 1000px 100%;
+}
+
+/* Pulse Effect */
+@keyframes pulse-slow {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.5;
+    }
+}
+
+.pulse {
+    animation: pulse-slow 3s ease-in-out infinite;
+}
+
+/* Glow Effect */
+@keyframes glow {
+    0%, 100% {
+        box-shadow: 0 0 5px rgba(102, 126, 234, 0.5);
+    }
+    50% {
+        box-shadow: 0 0 20px rgba(102, 126, 234, 0.8),
+                    0 0 30px rgba(118, 75, 162, 0.6);
+    }
+}
+
+.glow {
+    animation: glow 3s ease-in-out infinite;
+}
+
+/* Breathing Effect */
+@keyframes breathing {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+.breathing {
+    animation: breathing 4s ease-in-out infinite;
+}
+
+/* Flip Card Effect */
+.flip-card {
+    background-color: transparent;
+    width: 100%;
+    height: 300px;
+    perspective: 1000px;
+}
+
+.flip-card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+}
+
+.flip-card:hover .flip-card-inner {
+    transform: rotateY(180deg);
+}
+
+.flip-card-front,
+.flip-card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.flip-card-front {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.flip-card-back {
+    background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+    color: white;
+    transform: rotateY(180deg);
+}
+
+/* Bounce Animation */
+@keyframes bounce-custom {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+.bounce-custom {
+    animation: bounce-custom 2s infinite;
+}
+
+/* Slide In Fade */
+@keyframes slideInFade {
+    from {
+        opacity: 0;
+        transform: translate(-50px, -50px);
+    }
+    to {
+        opacity: 1;
+        transform: translate(0, 0);
+    }
+}
+
+.slide-in-fade {
+    animation: slideInFade 0.6s ease forwards;
+}
+
+/* Rotate Animation */
+@keyframes rotate360 {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.rotate {
+    animation: rotate360 2s linear infinite;
+}
+
+/* Jello Effect */
+@keyframes jello {
+    0%, 100% {
+        transform: skewX(0deg) skewY(0deg);
+    }
+    30% {
+        transform: skewX(-12.5deg) skewY(-12.5deg);
+    }
+    40% {
+        transform: skewX(6.25deg) skewY(6.25deg);
+    }
+    50% {
+        transform: skewX(-3.125deg) skewY(-3.125deg);
+    }
+    65% {
+        transform: skewX(1.5625deg) skewY(1.5625deg);
+    }
+    80% {
+        transform: skewX(-0.390625deg) skewY(-0.390625deg);
+    }
+}
+
+.jello {
+    animation: jello 0.9s ease-in-out;
+}
+
+/* Wiggle Animation */
+@keyframes wiggle {
+    0%, 100% {
+        transform: rotate(0deg);
+    }
+    25% {
+        transform: rotate(5deg);
+    }
+    75% {
+        transform: rotate(-5deg);
+    }
+}
+
+.wiggle {
+    animation: wiggle 0.5s ease-in-out infinite;
+}
+
+/* Text Animation */
+@keyframes textGlow {
+    0%, 100% {
+        text-shadow: 0 0 10px rgba(102, 126, 234, 0.5);
+    }
+    50% {
+        text-shadow: 0 0 20px rgba(102, 126, 234, 0.8),
+                     0 0 30px rgba(118, 75, 162, 0.6);
+    }
+}
+
+.text-glow {
+    animation: textGlow 2s ease-in-out infinite;
+}
+
+/* Border Animation */
+@keyframes borderAnimation {
+    0% {
+        border-color: rgba(102, 126, 234, 0.3);
+    }
+    50% {
+        border-color: rgba(102, 126, 234, 0.8);
+    }
+    100% {
+        border-color: rgba(102, 126, 234, 0.3);
+    }
+}
+
+.border-animate {
+    border: 2px solid rgba(102, 126, 234, 0.3);
+    animation: borderAnimation 3s ease-in-out infinite;
+}
+
+/* Floating Animation */
+@keyframes floating {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+.floating {
+    animation: floating 3s ease-in-out infinite;
+}
+
+/* Morph Animation */
+@keyframes morph {
+    0%, 100% {
+        border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+    }
+    50% {
+        border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%;
+    }
+}
+
+.morph {
+    animation: morph 8s ease-in-out infinite;
+}
+
+/* Neon Border */
+.neon-border {
+    border: 2px solid rgba(102, 126, 234, 0.5);
+    box-shadow: 0 0 10px rgba(102, 126, 234, 0.5),
+                inset 0 0 10px rgba(102, 126, 234, 0.3),
+                0 0 20px rgba(118, 75, 162, 0.3);
+}
+
+/* Dot Pattern Background */
+.dot-pattern {
+    background-image: radial-gradient(circle, rgba(102, 126, 234, 0.1) 1px, transparent 1px);
+    background-size: 20px 20px;
+}
+
+/* Gradient Animation */
+@keyframes gradientShift {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.gradient-animate {
+    background: linear-gradient(-45deg, #667eea, #764ba2, #667eea, #764ba2);
+    background-size: 400% 400%;
+    animation: gradientShift 15s ease infinite;
+}
+
+/* Particle Effect (for header) */
+@keyframes particle {
+    0% {
+        transform: translate(0, 0) rotate(0deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translate(100px, 100px) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+.particle {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background: rgba(102, 126, 234, 0.5);
+    border-radius: 50%;
+    animation: particle 3s ease-out forwards;
+}
+
+/* Smooth Collapse/Expand */
+.collapse {
+    transition: all 0.3s ease;
+}
+
+.collapsing {
+    height: 0;
+    overflow: hidden;
+}
+
+/* Smooth Hover Shadow */
+.hover-shadow {
+    transition: box-shadow 0.3s ease;
+}
+
+.hover-shadow:hover {
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+/* Smooth Background Color Change */
+.hover-bg-change {
+    transition: background-color 0.3s ease;
+}
+
+.hover-bg-change:hover {
+    background-color: rgba(102, 126, 234, 0.1);
+}
+
+/* Rainbow Text */
+@keyframes rainbow {
+    0% {
+        background-position: 0%;
+    }
+    100% {
+        background-position: 100%;
+    }
+}
+
+.rainbow-text {
+    background: linear-gradient(
+        90deg,
+        #667eea,
+        #764ba2,
+        #667eea
+    );
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: rainbow 3s linear infinite;
+}
+
+/* Smooth Image Overlay */
+.image-overlay {
+    position: relative;
+    overflow: hidden;
+}
+
+.image-overlay::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.3),
+        transparent
+    );
+    animation: shine 3s infinite;
+}
+
+@keyframes shine {
+    0% {
+        left: -100%;
+    }
+    100% {
+        left: 100%;
+    }
+}
+
+/* Modernist Card Design */
+.modern-card {
+    position: relative;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.modern-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, transparent, rgba(102, 126, 234, 0.1));
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+}
+
+.modern-card:hover::before {
+    transform: translateX(100%);
+}
+
+/* Gradient Border */
+.gradient-border {
+    position: relative;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.gradient-border::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    border-radius: 10px;
+    padding: 2px;
+    z-index: -1;
+}
+
+/* Smooth Transitions for All Interactive Elements */
+button,
+a,
+input,
+textarea,
+select {
+    transition: all 0.3s ease;
+}
+
+/* Focus Styles */
+button:focus,
+a:focus,
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+}
+
+/* Loading Animation */
+@keyframes loading {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.loading {
+    animation: loading 1s linear infinite;
+}
+
+/* Fade In Sequence */
+.fade-in-sequence {
+    opacity: 0;
+    animation: fadeIn 0.6s ease forwards;
+}
+
+.fade-in-sequence:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.fade-in-sequence:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.fade-in-sequence:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+.fade-in-sequence:nth-child(4) {
+    animation-delay: 0.4s;
+}
+
+.fade-in-sequence:nth-child(5) {
+    animation-delay: 0.5s;
+}
+
+/* Print Styles */
+@media print {
+    nav,
+    footer,
+    .contact-card,
+    #contactForm {
+        display: none;
+    }
+    
+    body {
+        color: black;
+    }
+    
+    section {
+        page-break-inside: avoid;
+    }
+}

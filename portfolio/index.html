@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shivam - Professional Portfolio</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="scroll-smooth">
+    <div id="particles-js"></div>
+    <div id="space-bg"></div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow-lg navbar-custom">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold brand-logo" href="#home">
+                <i class="fas fa-code me-2"></i>Shivam
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto nav-links-custom">
+                    <li class="nav-item"><a class="nav-link nav-link-custom" href="#home"><i class="fas fa-home me-1"></i>Home</a></li>
+                    <li class="nav-item"><a class="nav-link nav-link-custom" href="#about"><i class="fas fa-user me-1"></i>About</a></li>
+                    <li class="nav-item"><a class="nav-link nav-link-custom" href="#skills"><i class="fas fa-star me-1"></i>Skills</a></li>
+                    <li class="nav-item"><a class="nav-link nav-link-custom" href="#projects"><i class="fas fa-project-diagram me-1"></i>Projects</a></li>
+                    <li class="nav-item">
+<a class="nav-link nav-link-custom" href="#cocurricular">
+<i class="fas fa-users me-1"></i>Activities
+</a>
+</li>
+                    <li class="nav-item"><a class="nav-link nav-link-custom" href="#certificates"><i class="fas fa-certificate me-1"></i>Certificates</a></li>
+                    <li class="nav-item"><a class="nav-link nav-link-custom" href="#resume"><i class="fas fa-file-pdf me-1"></i>Resume</a></li>
+                    <li class="nav-item"><a class="nav-link nav-link-custom" href="#contact"><i class="fas fa-envelope me-1"></i>Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section min-vh-100 d-flex align-items-center justify-content-center bg-gradient text-white pt-5">
+        <div class="container text-center animate-fade-in">
+            <div class="profile-image mb-4">
+                <img src="assets/images/my.jpeg" alt="Profile" class="rounded-circle shadow-lg" width="240" height="240">
+            </div>
+            <h1 class="display-4 fw-bold mb-3">Hi, I'm Shivam</h1>
+            <p class="lead mb-4 text-light">Full Stack Developer | Web Designer | Tech Enthusiast</p>
+            <p class="mb-5 text-light">Crafting beautiful and functional web experiences</p>
+            <div class="hero-buttons">
+                <a href="#about" class="btn btn-light btn-lg me-3 hover-scale">Learn More</a>
+                <a href="#contact" class="btn btn-outline-light btn-lg hover-scale">Get In Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">About Me</h2>
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4">
+                    <div class="bg-white p-4 rounded-lg shadow-lg">
+                        <h4 class="mb-3 text-primary fw-bold"><i class="fas fa-graduation-cap me-2"></i>B.Tech Education</h4>
+                        <div class="mb-4 pb-3 border-bottom">
+                            <h5 class="fw-bold mb-2">Bachelor of Technology</h5>
+                            <p class="text-muted mb-3">Pursuing advanced knowledge in Computer Science & Information Technology, focusing on full-stack development, software engineering, and emerging technologies.</p>
+                            <div class="education-highlights">
+                                <p class="mb-2"><strong><i class="fas fa-check-circle text-success me-2"></i>Specialization:</strong> Web Development & Cloud Computing</p>
+                                <p class="mb-0"><strong><i class="fas fa-check-circle text-success me-2"></i>Focus Areas:</strong> DSA, Database Management, Software Architecture</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="bg-white p-4 rounded-lg shadow-lg">
+                        <h4 class="mb-3 text-primary fw-bold"><i class="fas fa-laptop-code me-2"></i>Technical Stack</h4>
+                        <div class="mb-4">
+                            <h5 class="fw-bold mb-3">Frontend Technologies</h5>
+                            <div class="d-flex flex-wrap gap-2">
+                                <div class="tech-badge d-flex align-items-center bg-light p-2 rounded"><i class="fab fa-html5 fa-lg text-danger me-2"></i><span>HTML5</span></div>
+                                <div class="tech-badge d-flex align-items-center bg-light p-2 rounded"><i class="fab fa-css3-alt fa-lg text-info me-2"></i><span>CSS3</span></div>
+                                <div class="tech-badge d-flex align-items-center bg-light p-2 rounded"><i class="fab fa-js-square fa-lg text-warning me-2"></i><span>JavaScript</span></div>
+                                <div class="tech-badge d-flex align-items-center bg-light p-2 rounded"><i class="fab fa-bootstrap fa-lg" style="color: #7952b3;"></i><span class="ms-2">Bootstrap</span></div>
+                            </div>
+                        </div>
+                        <div class="mb-4">
+                            <h5 class="fw-bold mb-3">Backend & Databases</h5>
+                            <div class="d-flex flex-wrap gap-2">
+                                <div class="tech-badge d-flex align-items-center bg-light p-2 rounded"><i class="fab fa-node-js fa-lg text-success me-2"></i><span>Node.js</span></div>
+                                <div class="tech-badge d-flex align-items-center bg-light p-2 rounded"><i class="fab fa-python fa-lg me-2" style="color: #3776ab;"></i><span>Python</span></div>
+                                <div class="tech-badge d-flex align-items-center bg-light p-2 rounded"><i class="fas fa-database fa-lg text-info me-2"></i><span>MongoDB</span></div>
+                                <div class="tech-badge d-flex align-items-center bg-light p-2 rounded"><i class="fas fa-database fa-lg text-primary me-2"></i><span>MySQL</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Developer Journey -->
+<section id="journey" class="section-padding bg-dark text-white">
+<div class="container">
+
+<h2 class="section-title text-center mb-5">My Coding Journey</h2>
+
+<div class="journey-container">
+
+<div class="journey-step">
+<h3>🏫 School</h3>
+<p>Studied at Guru Gobind Singh Public School, Bokaro where I first discovered my interest in computers and technology.</p>
+</div>
+
+<div class="journey-step">
+<h3>💡 First Programming</h3>
+<p>Began learning programming and web development which sparked my passion for building digital experiences.</p>
+</div>
+
+<div class="journey-step">
+<h3>🎓 College</h3>
+<p>Pursuing B.Tech in Computer Science at Lovely Professional University focusing on full stack development and DSA.</p>
+</div>
+
+<div class="journey-step">
+<h3>🚀 Projects</h3>
+<p>Built multiple real world projects including an E-Commerce website, Weather API dashboard and Task Manager.</p>
+</div>
+
+<div class="journey-step">
+<h3>🌍 Social Impact</h3>
+<p>Worked with Jan Jagran Kendra NGO helping farmers promote handmade products and rural entrepreneurship.</p>
+</div>
+
+<div class="journey-step">
+<h3>🎯 Future Goal</h3>
+<p>Aiming to become a Software Engineer building scalable web applications and impactful digital products.</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+    <!-- Education Journey -->
+<section id="education" class="section-padding bg-dark text-white">
+    <div class="container">
+        <h2 class="section-title text-center mb-5">My Education Journey</h2>
+
+        <div class="timeline">
+
+            <!-- School -->
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <h4>🏫 Guru Gobind Singh Public School</h4>
+                    <p class="timeline-date">Bokaro, Jharkhand</p>
+                    <p>Completed my schooling where I developed interest in computers, technology and programming.</p>
+                </div>
+            </div>
+
+            <!-- Class 12 -->
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <h4>📘 Senior Secondary Education (Class 12)</h4>
+                    <p class="timeline-date">Science Stream</p>
+                    <p>Focused on Mathematics and Science which helped build analytical and problem solving skills.</p>
+                </div>
+            </div>
+
+            <!-- College -->
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <h4>🎓 B.Tech – Computer Science & Engineering</h4>
+                    <p class="timeline-date">Lovely Professional University</p>
+                    <p>Currently pursuing B.Tech CSE with focus on Web Development, Data Structures and Software Engineering.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section-padding bg-dark text-white">
+        <div class="container">
+            <h2 class="section-title text-center mb-2 text-white">Skills & Expertise</h2>
+            <p class="text-center text-muted mb-5">Comprehensive technical skills developed through hands-on projects and professional training</p>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="skill-card p-4 rounded-lg shadow-lg h-100 hover-lift" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <div class="skill-icon mb-3"><i class="fas fa-paint-brush fa-3x text-light"></i></div>
+                        <h4 class="mb-3 text-white">Frontend Development</h4>
+                        <p class="text-light small mb-3">Creating responsive, interactive user interfaces with modern frameworks and design principles</p>
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><i class="fas fa-check-circle text-light me-2"></i><span class="badge bg-light text-dark">HTML5</span></li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-light me-2"></i><span class="badge bg-light text-dark">CSS3</span></li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-light me-2"></i><span class="badge bg-light text-dark">JavaScript</span></li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-light me-2"></i><span class="badge bg-light text-dark">Bootstrap</span></li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-light me-2"></i><span class="badge bg-light text-dark">Tailwind CSS</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="skill-card p-4 rounded-lg shadow-lg h-100 hover-lift" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <div class="skill-icon mb-3"><i class="fas fa-server fa-3x text-light"></i></div>
+                        <h4 class="mb-3 text-white">Backend Development</h4>
+                        <p class="text-light small mb-3">Building scalable server-side applications with robust databases and APIs</p>
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><i class="fas fa-check-circle text-light me-2"></i><span class="badge bg-light text-dark">Node.js</span></li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-light me-2"></i><span class="badge bg-light text-dark">Python</span></li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-light me-2"></i><span class="badge bg-light text-dark">MySQL</span></li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-light me-2"></i><span class="badge bg-light text-dark">MongoDB</span></li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-light me-2"></i><span class="badge bg-light text-dark">REST APIs</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="skill-card p-4 rounded-lg shadow-lg h-100 hover-lift" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <div class="skill-icon mb-3"><i class="fas fa-tools fa-3x text-light"></i></div>
+                        <h4 class="mb-3 text-white">Tools & Technologies</h4>
+                        <p class="text-light small mb-3">Industry-standard tools for development, version control, and deployment</p>
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><i class="fas fa-check-circle text-light me-2"></i><span class="badge bg-light text-dark">Git & GitHub</span></li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-light me-2"></i><span class="badge bg-light text-dark">VS Code</span></li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-light me-2"></i><span class="badge bg-light text-dark">Docker</span></li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-light me-2"></i><span class="badge bg-light text-dark">Figma</span></li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-light me-2"></i><span class="badge bg-light text-dark">DevOps</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Featured Projects</h2>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="project-card bg-white rounded-lg shadow-lg overflow-hidden hover-lift">
+                        <div class="project-image" style="height: 200px; background-size: cover; background-position: center; background-image: url('assets/images/ecommerce.webp');"></div>
+                        <div class="p-4">
+                            <h5 class="mb-2">E-Commerce Platform</h5>
+                            <p class="text-muted mb-3">A fully responsive e-commerce website built with HTML, CSS, and JavaScript</p>
+                            <div class="mb-3"><span class="badge bg-primary">HTML5</span><span class="badge bg-primary">CSS3</span><span class="badge bg-primary">JavaScript</span></div>
+                            <a href="https://github.com/Shyam00111/CA2-Project-" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">View Project</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="project-card bg-white rounded-lg shadow-lg overflow-hidden hover-lift">
+                        <div class="project-image" style="height: 200px; background-size: cover; background-position: center; background-image: url('assets/images/task.webp');"></div>
+                        <div class="p-4">
+                            <h5 class="mb-2">EduTrack App</h5>
+                            <p class="text-muted mb-3">Interactive task and attendance manager for teacher and student with local storage and beautiful UI design</p>
+                            <div class="mb-3"><span class="badge bg-danger">Bootstrap</span><span class="badge bg-danger">JavaScript</span><span class="badge bg-danger">LocalStorage</span></div>
+                            <a href="https://github.com/Shyam00111/Attendance_and_co_curriculum" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-danger">View Project</a>
+                            <button class="btn btn-danger mt-2" onclick="openGallery('task')">
+View Gallery
+</button>
+
+
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="project-card bg-white rounded-lg shadow-lg overflow-hidden hover-lift">
+                        <div class="project-image" style="height: 200px; background-size: cover; background-position: center; background-image: url('assets/images/api.png');"></div>
+                        <div class="p-4">
+                            <h5 class="mb-2">API Dashboard</h5>
+                            <p class="text-muted mb-3">Real-time weather , medicine and reciepe app using API integration with Tailwind CSS styling</p>
+                            <div class="mb-3"><span class="badge bg-info">Tailwind CSS</span><span class="badge bg-info">API</span><span class="badge bg-info">JavaScript</span></div>
+                            
+                            <a href="https://github.com/Shyam00111/api-website" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-info">View Project</a>
+                            <button class="btn btn-info mt-2" onclick="openGallery('api')">
+View Gallery
+</button>
+
+
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="code-preview" class="section-padding bg-light">
+
+
+    <!-- Co-Curricular Activities -->
+<section id="cocurricular" class="section-padding bg-light">
+    <div class="container">
+        <h2 class="section-title text-center mb-5">Co-Curricular Activities</h2>
+
+        <div class="row align-items-center">
+
+            <!-- Image -->
+            <div class="col-lg-6 mb-4">
+                <div class="cocurricular-img">
+                    <img src="assets/images/jjklogo.jpg" class="img-fluid rounded shadow-lg" alt="Jan Jagran Kendra Work">
+                </div>
+            </div>
+
+            <!-- Content -->
+            <div class="col-lg-6">
+                <div class="cocurricular-content p-4 shadow-lg rounded bg-white">
+                    <h4 class="mb-3 text-primary">
+                        <i class="fas fa-hands-helping me-2"></i>
+                        Jan Jagran Kendra (JJK)
+                    </h4>
+
+                    <p class="text-muted">
+                        Worked with <strong>Jan Jagran Kendra</strong>, an NGO associated with
+                        <strong>NABARD</strong>, focusing on rural development and empowerment.
+                    </p>
+
+                    <ul class="list-unstyled mb-3">
+                        <li><i class="fas fa-check-circle text-success me-2"></i>Organized rural fair for farmers</li>
+                        <li><i class="fas fa-check-circle text-success me-2"></i>Promoted handmade products</li>
+                        <li><i class="fas fa-check-circle text-success me-2"></i>Supported rural entrepreneurship</li>
+                        <li><i class="fas fa-check-circle text-success me-2"></i>Helped farmers improve income opportunities</li>
+                    </ul>
+
+                    <a href="assets/images/jjk.jpg" download class="btn btn-primary">
+                        <i class="fas fa-download me-2"></i>Download Certificate
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <!-- Certificates Section -->
+    <section id="certificates" class="section-padding bg-white">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Certifications</h2>
+            <div class="row g-4 mb-5">
+                <div class="col-lg-6">
+                    <div class="certificate-card bg-white rounded-lg shadow-lg overflow-hidden hover-lift h-100 border border-light">
+                        <div class="certificate-preview p-3" style="min-height: 150px; background: linear-gradient(135deg, #0A66C2 0%, #0A66C2 100%); display: flex; align-items: center; justify-content: center;">
+                            <div class="text-white text-center">
+                                <i class="fab fa-meta fa-3x mb-2"></i>
+                                <h6 class="mb-1 fw-bold">Meta Certificate</h6>
+                                <p class="small mb-0">Python Programming</p>
+                            </div>
+                        </div>
+                        <div class="p-3">
+                            <h6 class="mb-1 text-primary">Programming in Python</h6>
+                            <p class="text-muted mb-1 small"><i class="fas fa-building me-2"></i><strong>Meta (Coursera)</strong></p>
+                            <p class="text-muted mb-2 small"><i class="fas fa-calendar me-2"></i>Feb 10, 2024</p>
+                            <div class="d-grid gap-1">
+                                <button onclick="downloadCertificate('assets/images/ca1 certificate.png', 'Meta-Programming-Python.png')" class="btn btn-sm btn-primary"><i class="fas fa-download me-2"></i>Download</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="certificate-card bg-white rounded-lg shadow-lg overflow-hidden hover-lift h-100 border border-light">
+                        <div class="certificate-preview p-3" style="min-height: 150px; background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%); display: flex; align-items: center; justify-content: center;">
+                            <div class="text-white text-center">
+                                <i class="fas fa-fire fa-3x mb-2" style="color: #f7df1e;"></i>
+                                <h6 class="mb-1 fw-bold">freeCodeCamp</h6>
+                                <p class="small mb-0">Web Design</p>
+                            </div>
+                        </div>
+                        <div class="p-3">
+                            <h6 class="mb-1 text-success">Responsive Web Design</h6>
+                            <p class="text-muted mb-1 small"><i class="fas fa-building me-2"></i><strong>freeCodeCamp</strong></p>
+                            <p class="text-muted mb-2 small"><i class="fas fa-calendar me-2"></i>Nov 30, 2023</p>
+                            <div class="d-grid gap-1">
+                                <button onclick="downloadCertificate('assets/images/codecamp.png', 'FreeCodeCamp-Certificate.png')" class="btn btn-sm btn-success"><i class="fas fa-download me-2"></i>Download</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="certificate-card bg-white rounded-lg shadow-lg overflow-hidden hover-lift h-100 border border-light">
+                        <div class="certificate-preview p-3" style="min-height: 150px; background: linear-gradient(135deg, #1e5a96 0%, #0d47a1 100%); display: flex; align-items: center; justify-content: center;">
+                            <div class="text-white text-center">
+                                <i class="fas fa-laptop-code fa-3x mb-2"></i>
+                                <h6 class="mb-1 fw-bold">W3grads</h6>
+                                <p class="small mb-0">DSA Training</p>
+                            </div>
+                        </div>
+                        <div class="p-3">
+                            <h6 class="mb-1 text-info">Master DSA</h6>
+                            <p class="text-muted mb-1 small"><i class="fas fa-building me-2"></i><strong>W3grads</strong></p>
+                            <p class="text-muted mb-2 small"><i class="fas fa-calendar me-2"></i>June - July 2025</p>
+                            <div class="d-grid gap-1">
+                                <button onclick="downloadCertificate('assets/images/shyam.jpg', 'W3grads-DSA-Certificate.jpg')" class="btn btn-sm btn-info"><i class="fas fa-download me-2"></i>Download</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="certificate-card bg-white rounded-lg shadow-lg overflow-hidden hover-lift h-100 border border-light">
+                        <div class="certificate-preview p-3" style="min-height: 150px; background: linear-gradient(135deg, #0d1b2a 0%, #1a3a52 100%); display: flex; align-items: center; justify-content: center;">
+                            <div class="text-white text-center">
+                                <i class="fas fa-shield-alt fa-3x mb-2" style="color: #00ff88;"></i>
+                                <h6 class="mb-1 fw-bold">CyberSec Symposium</h6>
+                                <p class="small mb-0">LPU Conference</p>
+                            </div>
+                        </div>
+                        <div class="p-3">
+                            <h6 class="mb-1" style="color: #00ff88;">CyberSecurity</h6>
+                            <p class="text-muted mb-1 small"><i class="fas fa-building me-2"></i><strong>LPU</strong></p>
+                            <p class="text-muted mb-2 small"><i class="fas fa-calendar me-2"></i>April 1-3, 2024</p>
+                            <div class="d-grid gap-1">
+                                <button onclick="downloadCertificate('assets/images/symposium.jpeg', 'CyberSec-Symposium-Certificate.jpeg')" class="btn btn-sm btn-success"><i class="fas fa-download me-2"></i>Download</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section id="resume" class="section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Resume & CV</h2>
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="bg-white p-5 rounded-lg shadow-lg text-center">
+                        <i class="fas fa-file-pdf fa-4x text-danger mb-4"></i>
+                        <h4 class="mb-3">Download My Resume</h4>
+                        <p class="text-muted mb-4">Get my complete professional resume and CV in PDF format. Perfect for recruiters and hiring managers.</p>
+                        <a href="assets/images/SHYAM P CV1.pdf" download class="btn btn-primary btn-lg mb-3">
+                            <i class="fas fa-download me-2"></i>Download CV (PDF)
+                        </a>
+                        <p class="text-muted small mt-3">📄 Format: PDF | Size: Professional | Updated: March 2026</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Get In Touch</h2>
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="row g-4 mb-5">
+                        <div class="col-md-4">
+                            <div class="contact-card bg-white p-4 rounded-lg shadow-sm text-center hover-lift">
+                                <i class="fab fa-github fa-2x text-dark mb-3"></i>
+                                <h5>GitHub</h5>
+                                <p><a href="https://github.com/Shyam00111" target="_blank" rel="noopener noreferrer" class="text-decoration-none">github.com/Shyam00111</a></p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="contact-card bg-white p-4 rounded-lg shadow-sm text-center hover-lift">
+                                <i class="fab fa-linkedin fa-2x text-info mb-3"></i>
+                                <h5>LinkedIn</h5>
+                                <p><a href="https://www.linkedin.com/in/shivam-shyam-332857298/" target="_blank" rel="noopener noreferrer" class="text-decoration-none">Shivam Shyam</a></p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="contact-card bg-white p-4 rounded-lg shadow-sm text-center hover-lift">
+                                <i class="fas fa-map-marker-alt fa-2x text-danger mb-3"></i>
+                                <h5>Location</h5>
+                                <p>India</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form id="contactForm" class="bg-white p-5 rounded-lg shadow-lg">
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Full Name</label>
+                            <input type="text" class="form-control form-control-lg" id="name" name="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email Address</label>
+                            <input type="email" class="form-control form-control-lg" id="email" name="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="subject" class="form-label">Subject</label>
+                            <input type="text" class="form-control form-control-lg" id="subject" name="subject" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea class="form-control form-control-lg" id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg w-100">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="shortcut-info">
+<p><strong>Keyboard Shortcuts:</strong></p>
+<ul>
+<li>Press <b>G</b> → Open GitHub</li>
+<li>Press <b>R</b> → Download Resume</li>
+<li>Press <b>P</b> → Go to Projects</li>
+<li>Press <b>C</b> → Go to Contact</li>
+</ul>
+</div>
+  <!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Particles JS -->
+<script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+
+<script>
+particlesJS("particles-js", {
+  particles: {
+    number: { value: 60 },
+    size: { value: 2 },
+    move: { speed: 0.6 },
+    line_linked: {
+      enable: true,
+      opacity: 0.15
+    }
+  }
+});
+</script>
+
+<!-- Custom JS -->
+<script src="js/script.js"></script>
+<div class="modal fade" id="projectGallery" tabindex="-1">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content bg-dark text-white">
+
+<div class="modal-header">
+<h5 class="modal-title">Project Gallery</h5>
+<button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+</div>
+
+<div class="modal-body text-center">
+
+<div id="galleryImages"></div>
+
+<div class="mt-3">
+<button class="btn btn-secondary" onclick="prevImage()">Prev</button>
+<button class="btn btn-primary" onclick="nextImage()">Next</button>
+</div>
+
+</div>
+
+</div>
+</div>
+</div>
+<!-- AI Chatbot -->
+<div id="chatbot">
+
+<div id="chatHeader">
+💬 Ask Shivam AI
+</div>
+
+<div id="chatBody">
+
+<p class="bot">Hi! I'm Shivam's AI assistant. Ask me about projects or skills.</p>
+
+<p class="suggestion" onclick="ask('projects')">Projects</p>
+<p class="suggestion" onclick="ask('skills')">Skills</p>
+<p class="suggestion" onclick="ask('education')">Education</p>
+<p class="suggestion" onclick="ask('contact')">Contact</p>
+
+</div>
+
+
+<div id="chatInputArea">
+<input type="text" id="userInput" placeholder="Ask something...">
+<button onclick="sendMessage()">Send</button>
+</div>
+
+</div>
+
+
+
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    <p class="mb-0">&copy; 2026 Shivam. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <div class="social-links">
+                        <a href="https://github.com/Shyam00111" target="_blank" rel="noopener noreferrer" class="text-white text-decoration-none me-3 hover-social"><i class="fab fa-github fa-lg"></i></a>
+                        <a href="https://www.linkedin.com/in/shivam-shyam-332857298/" target="_blank" rel="noopener noreferrer" class="text-white text-decoration-none me-3 hover-social"><i class="fab fa-linkedin fa-lg"></i></a>
+                        <a href="#" class="text-white text-decoration-none me-3 hover-social"><i class="fab fa-twitter fa-lg"></i></a>
+                        <a href="#" class="text-white text-decoration-none hover-social"><i class="fab fa-instagram fa-lg"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+

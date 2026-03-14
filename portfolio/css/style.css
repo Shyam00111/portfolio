@@ -1,0 +1,836 @@
+/* ============================================
+   SPACE / GALAXY PURPLE THEME
+   ============================================ */
+
+body{
+    background: radial-gradient(circle at top, #1a0033, #020010 70%);
+    color: #e6e6ff;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Stars Background */
+body::before{
+    content:"";
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background-image:
+        radial-gradient(2px 2px at 20% 30%, #ffffff, transparent),
+        radial-gradient(2px 2px at 70% 60%, #ffffff, transparent),
+        radial-gradient(2px 2px at 40% 80%, #ffffff, transparent),
+        radial-gradient(1px 1px at 90% 20%, #ffffff, transparent),
+        radial-gradient(1px 1px at 10% 50%, #ffffff, transparent);
+    background-repeat:no-repeat;
+    z-index:-1;
+    opacity:0.4;
+}
+
+/* Navbar Space Style */
+
+.navbar-custom{
+    background: rgba(10,0,40,0.8) !important;
+    backdrop-filter: blur(15px);
+    border-bottom:1px solid rgba(140,80,255,0.3);
+}
+
+.navbar-brand{
+    color:#c084fc !important;
+    text-shadow:0 0 10px #a855f7;
+}
+
+.nav-link-custom{
+    color:#ddd !important;
+}
+
+.nav-link-custom:hover{
+    color:#c084fc !important;
+    text-shadow:0 0 8px #a855f7;
+}
+
+/* Hero Section */
+
+.hero-section{
+    background: radial-gradient(circle at top,#2b0b4e,#060013 70%);
+}
+
+.hero-section h1{
+    color:#e9d5ff;
+    text-shadow:0 0 20px #a855f7;
+}
+
+.hero-section p{
+    color:#c4b5fd;
+}
+
+/* Buttons Neon */
+
+.btn{
+    border-radius:30px;
+    transition:all 0.3s ease;
+}
+
+.btn-primary{
+    background: linear-gradient(135deg,#7c3aed,#a855f7);
+    border:none;
+    box-shadow:0 0 15px #9333ea;
+}
+
+.btn-primary:hover{
+    transform:translateY(-3px);
+    box-shadow:0 0 25px #a855f7;
+}
+
+/* Cards */
+
+.skill-card,
+.project-card,
+.certificate-card,
+.contact-card{
+    background: rgba(30,10,60,0.7) !important;
+    backdrop-filter: blur(10px);
+    border:1px solid rgba(168,85,247,0.3);
+    color:#ddd;
+}
+
+.skill-card:hover,
+.project-card:hover,
+.certificate-card:hover{
+    transform: translateY(-8px);
+    box-shadow:0 0 25px rgba(168,85,247,0.6);
+}
+
+/* Section Titles */
+
+.section-title{
+    color:#d8b4fe;
+    text-shadow:0 0 15px #9333ea;
+}
+
+/* Badges */
+
+.badge{
+    background:#7c3aed !important;
+}
+
+/* Project Image Overlay */
+
+.project-image{
+    position:relative;
+}
+
+.project-image::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:linear-gradient(to bottom,transparent,rgba(0,0,0,0.6));
+}
+
+/* Footer */
+
+footer{
+    background:#030014 !important;
+    border-top:1px solid rgba(168,85,247,0.4);
+}
+
+/* Social Icons Glow */
+
+.hover-social:hover{
+    color:#c084fc !important;
+    text-shadow:0 0 15px #a855f7;
+}
+
+/* Input Fields */
+
+input,
+textarea{
+    background:rgba(20,5,40,0.7) !important;
+    border:1px solid rgba(168,85,247,0.4) !important;
+    color:#eee !important;
+}
+
+input:focus,
+textarea:focus{
+    box-shadow:0 0 10px #9333ea !important;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:linear-gradient(#7c3aed,#a855f7);
+    border-radius:10px;
+}
+/* FORCE SPACE THEME BACKGROUND */
+
+.bg-light{
+    background: radial-gradient(circle at top,#1a0033,#020010 70%) !important;
+    color:#e6e6ff !important;
+}
+
+.bg-white{
+    background: rgba(20,10,40,0.8) !important;
+    backdrop-filter: blur(10px);
+    border:1px solid rgba(168,85,247,0.3);
+    color:#ddd !important;
+}
+
+/* Section background */
+section{
+    background: transparent !important;
+}
+
+/* Form fix */
+
+.form-control{
+    background: rgba(30,10,60,0.7) !important;
+    border:1px solid rgba(168,85,247,0.4) !important;
+    color:#fff !important;
+}
+
+.form-label{
+    color:#c4b5fd;
+}
+
+/* Inputs text */
+
+input::placeholder,
+textarea::placeholder{
+    color:#aaa;
+}
+
+/* Resume section card */
+
+#resume .bg-white{
+    background: rgba(25,10,50,0.9) !important;
+}
+
+/* Certificate cards */
+
+.certificate-card{
+    background: rgba(25,10,50,0.9) !important;
+}
+
+/* Contact card */
+
+.contact-card{
+    background: rgba(25,10,50,0.9) !important;
+}
+/* Fix dark text visibility */
+
+.text-muted{
+    color:#cfc7ff !important;
+}
+
+p{
+    color:#e6e0ff;
+}
+
+h5{
+    color:#ffffff;
+}
+
+.education-highlights p{
+    color:#d6ccff;
+}
+/* EDUCATION TIMELINE */
+
+.timeline{
+    position: relative;
+    max-width: 900px;
+    margin: auto;
+}
+
+.timeline::after{
+    content:'';
+    position:absolute;
+    width:4px;
+    background:#764ba2;
+    top:0;
+    bottom:0;
+    left:50%;
+    margin-left:-2px;
+}
+
+.timeline-item{
+    padding:20px 40px;
+    position:relative;
+    width:50%;
+}
+
+.timeline-item:nth-child(odd){
+    left:0;
+}
+
+.timeline-item:nth-child(even){
+    left:50%;
+}
+
+.timeline-content{
+    background:rgba(255,255,255,0.05);
+    padding:20px;
+    border-radius:10px;
+    border:1px solid rgba(255,255,255,0.2);
+    backdrop-filter: blur(8px);
+    transition:0.3s;
+}
+
+.timeline-content:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 25px rgba(118,75,162,0.6);
+}
+
+.timeline-date{
+    font-size:14px;
+    color:#bbb;
+}
+
+/* timeline circles */
+
+.timeline-item::after{
+    content:'';
+    position:absolute;
+    width:20px;
+    height:20px;
+    right:-10px;
+    background:#667eea;
+    border-radius:50%;
+    top:25px;
+    z-index:1;
+}
+
+.timeline-item:nth-child(even)::after{
+    left:-10px;
+}
+
+/* mobile */
+
+@media screen and (max-width:768px){
+
+.timeline::after{
+left:20px;
+}
+
+.timeline-item{
+width:100%;
+padding-left:60px;
+padding-right:25px;
+}
+
+.timeline-item:nth-child(even){
+left:0;
+}
+
+.timeline-item::after{
+left:10px;
+}
+
+}
+/* ================= GLOBAL SMOOTHNESS ================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    line-height:1.6;
+    transition:all 0.3s ease;
+}
+
+/* ================= SECTION SPACING ================= */
+
+.section-padding{
+    padding:100px 0;
+}
+
+/* ================= CONTAINER FIX ================= */
+
+.container{
+    max-width:1200px;
+}
+
+/* ================= HERO SECTION ================= */
+
+.hero-section{
+    background: linear-gradient(135deg,#667eea,#764ba2);
+    min-height:100vh;
+}
+
+.hero-section h1{
+    letter-spacing:1px;
+}
+
+/* ================= NAVBAR SMOOTH ================= */
+
+.navbar{
+    transition:all 0.3s ease;
+}
+
+.navbar-brand{
+    font-size:22px;
+}
+
+.nav-link{
+    transition:0.3s;
+}
+
+.nav-link:hover{
+    color:#667eea !important;
+}
+
+/* ================= CARDS ================= */
+
+.project-card,
+.skill-card,
+.certificate-card,
+.contact-card{
+
+    border-radius:12px;
+    transition:all 0.35s ease;
+    border:none;
+}
+
+/* hover effect */
+
+.project-card:hover,
+.skill-card:hover,
+.certificate-card:hover,
+.contact-card:hover{
+
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(0,0,0,0.2);
+}
+
+/* ================= BUTTONS ================= */
+
+.btn{
+    border-radius:30px;
+    transition:all 0.3s ease;
+}
+
+.btn:hover{
+    transform:translateY(-2px);
+}
+
+/* ================= PROFILE IMAGE ================= */
+
+.profile-image img{
+    transition:all 0.4s ease;
+}
+
+.profile-image img:hover{
+    transform:scale(1.05);
+}
+
+/* ================= PROJECT IMAGE ================= */
+
+.project-image{
+    transition:0.4s;
+}
+
+.project-card:hover .project-image{
+    transform:scale(1.05);
+}
+
+/* ================= SECTION TITLES ================= */
+
+.section-title{
+    font-weight:700;
+    letter-spacing:1px;
+}
+
+/* ================= BADGES ================= */
+
+.badge{
+    margin-right:6px;
+}
+
+/* ================= CONTACT FORM ================= */
+
+.form-control{
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.form-control:focus{
+    box-shadow:0 0 0 0.2rem rgba(102,126,234,0.3);
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+    font-size:14px;
+}
+
+/* ================= SOCIAL ICON HOVER ================= */
+
+.hover-social{
+    transition:0.3s;
+}
+
+.hover-social:hover{
+    color:#667eea !important;
+}
+
+/* ================= MOBILE RESPONSIVE ================= */
+
+@media(max-width:768px){
+
+.section-padding{
+    padding:60px 0;
+}
+
+.hero-section h1{
+    font-size:34px;
+}
+
+}
+/* ================= SMOOTH PAGE FADE ================= */
+
+body{
+    animation: fadePage 0.8s ease;
+}
+
+@keyframes fadePage{
+    from{
+        opacity:0;
+        transform:translateY(10px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+
+/* ================= GLASS EFFECT ================= */
+
+.glass-card{
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(12px);
+    border-radius:12px;
+    border:1px solid rgba(255,255,255,0.15);
+}
+
+
+/* ================= MODERN SHADOW ================= */
+
+.shadow-lg{
+    box-shadow:0 15px 35px rgba(0,0,0,0.15) !important;
+}
+
+
+/* ================= BUTTON UPGRADE ================= */
+
+.btn-primary{
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    border:none;
+}
+
+.btn-primary:hover{
+    background:linear-gradient(135deg,#764ba2,#667eea);
+}
+
+
+/* ================= PROJECT CARD GLOW ================= */
+
+.project-card{
+    position:relative;
+    overflow:hidden;
+}
+
+.project-card::before{
+    content:'';
+    position:absolute;
+    top:0;
+    left:-100%;
+    width:100%;
+    height:100%;
+    background:linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,0.3),
+        transparent
+    );
+    transition:0.6s;
+}
+
+.project-card:hover::before{
+    left:100%;
+}
+
+
+/* ================= IMAGE SMOOTH ZOOM ================= */
+
+.project-image{
+    transition:transform 0.5s ease;
+}
+
+.project-card:hover .project-image{
+    transform:scale(1.1);
+}
+
+
+/* ================= SKILL CARD HOVER ================= */
+
+.skill-card{
+    transition:all 0.35s ease;
+}
+
+.skill-card:hover{
+    transform:translateY(-8px);
+}
+
+
+/* ================= CERTIFICATE CARD ================= */
+
+.certificate-card{
+    transition:all 0.35s ease;
+}
+
+.certificate-card:hover{
+    transform:scale(1.03);
+}
+
+
+/* ================= HERO TEXT EFFECT ================= */
+
+.hero-section h1{
+    background:linear-gradient(90deg,#fff,#cfd9ff);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+
+/* ================= NAVBAR BLUR ================= */
+
+.navbar-custom{
+    backdrop-filter: blur(8px);
+}
+
+
+/* ================= SCROLLBAR ================= */
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-track{
+    background:#f1f1f1;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#667eea;
+    border-radius:10px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#764ba2;
+}
+
+
+/* ================= HERO BUTTON ANIMATION ================= */
+
+.hero-buttons .btn{
+    transition:all 0.35s ease;
+}
+
+.hero-buttons .btn:hover{
+    transform:scale(1.05);
+}
+
+
+/* ================= PROFILE IMAGE GLOW ================= */
+
+.profile-image img{
+    border:4px solid white;
+    transition:0.4s;
+}
+
+.profile-image img:hover{
+    box-shadow:0 0 30px rgba(118,75,162,0.6);
+}
+
+
+/* ================= SECTION TITLE LINE ================= */
+
+.section-title{
+    position:relative;
+}
+
+.section-title::after{
+    content:'';
+    display:block;
+    width:70px;
+    height:3px;
+    background:#667eea;
+    margin:10px auto;
+    border-radius:10px;
+}
+
+#particles-js{
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top:0;
+    left:0;
+    z-index:-1;
+    background: radial-gradient(circle at top, #3b0764, #020617);
+}
+
+.hero-section h1{
+    text-shadow: 0 0 20px rgba(167,139,250,0.8);
+}
+
+.hero-section p{
+    opacity:0.9;
+}
+.cocurricular-img img{
+    max-width:300px;
+    display:block;
+    margin:auto;
+    background:white;
+    padding:20px;
+    border-radius:20px;
+}
+.journey-container{
+max-width:800px;
+margin:auto;
+position:relative;
+}
+
+.journey-container::before{
+content:"";
+position:absolute;
+left:50%;
+top:0;
+width:4px;
+height:100%;
+background:#6d28d9;
+transform:translateX(-50%);
+}
+
+.journey-step{
+background:#0f172a;
+padding:20px;
+margin:40px 0;
+border-radius:10px;
+width:45%;
+position:relative;
+box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+.journey-step:nth-child(odd){
+left:0;
+}
+
+.journey-step:nth-child(even){
+left:55%;
+}
+
+.journey-step h3{
+color:#a78bfa;
+margin-bottom:10px;
+}
+.shortcut-info{
+margin-top:20px;
+font-size:14px;
+opacity:0.8;
+}
+
+.shortcut-info li{
+list-style:none;
+margin-bottom:5px;
+}
+#chatbot{
+position:fixed;
+bottom:20px;
+right:20px;
+width:300px;
+background:white;
+border-radius:10px;
+box-shadow:0 0 20px rgba(0,0,0,0.2);
+overflow:hidden;
+font-size:14px;
+z-index:9999;
+}
+
+#chatHeader{
+background:#8a2be2;
+color:white;
+padding:10px;
+font-weight:bold;
+text-align:center;
+}
+
+#chatBody{
+height:200px;
+overflow-y:auto;
+padding:10px;
+background:#f5f5f5;
+}
+
+#chatBody p{
+margin:6px 0;
+}
+
+.bot{
+color:#333;
+}
+
+.user{
+text-align:right;
+color:#8a2be2;
+}
+
+#chatInputArea{
+display:flex;
+}
+
+#chatInputArea input{
+flex:1;
+border:none;
+padding:8px;
+outline:none;
+}
+
+#chatInputArea button{
+background:#8a2be2;
+color:white;
+border:none;
+padding:8px 12px;
+}
+#space-bg{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+z-index:-1;
+background:black;
+}
+.suggestion{
+display:inline-block;
+background:#eee;
+padding:6px 12px;
+margin:4px;
+border-radius:20px;
+cursor:pointer;
+font-size:12px;
+}
+
+.suggestion:hover{
+background:#8a2be2;
+color:white;
+}
